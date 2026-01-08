@@ -1,1 +1,0 @@
-Isso é a sidebar
